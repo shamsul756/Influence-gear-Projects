@@ -143,7 +143,7 @@ This project demonstrates how to build a **clean, responsive, and visually engag
 
 ## 📷 Preview
 
-> *(Add screenshots or live demo link here for better presentation)*
+> https://pixor.netlify.app/
 
 ---
 
